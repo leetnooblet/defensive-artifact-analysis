@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+cases/
+artifacts/
+samples/
+*.pcap
+*.pcapng
