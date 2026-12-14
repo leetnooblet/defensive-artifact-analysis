@@ -1,0 +1,5 @@
+name: "defensive_artifact_analysis"
+title: "Defensive Artifact Analysis"
+description: "Route authorized suspicious files, captures, logs, and public threat reports through read-only static triage, evidence reporting, and draft detections without executing samples or touching live systems."
+category: "Work and knowledge"
+include_in_prompt: false
